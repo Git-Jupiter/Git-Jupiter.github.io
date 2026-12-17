@@ -1,8 +1,105 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Donut Dunker: a donut-filled idle bakery game. Official privacy policy and player support."><title>Donut Dunker — Privacy &amp; Support</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="styles.css"></head>
-<body><header><a class="brand" href="./">Donut Dunker</a><nav aria-label="Main navigation"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav></header>
-<main id="main"><div class="hero"><div><span class="badge">Currently in development</span><h1>A little dunk.<br>A lot of dough.</h1><p class="intro">Tap a donut, grow your bakery, and keep the dough rolling.</p></div><img src="icon.png" width="180" height="180" alt="Donut Dunker cartoon donut artwork"></div>
-<p>Donut Dunker is an idle bakery game with automatic production, recipes, coffee upgrades, and Sprinkles. This is the official home for privacy information and player support.</p>
-<div class="actions"><a class="button" href="privacy.html">Read the privacy policy</a><a class="button" href="support.html">Get support</a></div>
-<p class="note">The game is being tested on iPhone. An App Store download is not available on this site yet.</p>
-</main><footer>Donut Dunker · <a href="mailto:joincaseflow@gmail.com">joincaseflow@gmail.com</a></footer></body></html>
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donut Dunker — Idle Bakery Game for iPhone</title>
+<meta name="description" content="Dunk donuts, hire pastry chefs and build a bakery that keeps baking while you're away. Explore six screens from Donut Dunker for iPhone.">
+<meta name="theme-color" content="#173e70">
+<meta property="og:title" content="Donut Dunker • Build Your Donut Empire">
+<meta property="og:image" content="https://git-jupiter.github.io/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Lucky;src:url(LuckiestGuy-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;color:#321e34;background:#fff5df;font:17px/1.5 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+nav,footer{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;padding:18px 4%;font-size:15px;font-weight:700}
+nav{max-width:1100px;margin:auto}
+nav strong{margin-right:auto;font:24px Lucky,system-ui;color:#912053}
+h1{margin:0;background:#153f77;line-height:0;border-block:4px solid #301c33}
+h1 img{display:block;width:min(100%,940px);margin:auto;height:auto}
+.intro{text-align:center;max-width:680px;padding:0 18px 36px;margin:auto}
+.tag,button{background:#ffce63;border:3px solid #301c33;box-shadow:0 4px #301c33;border-radius:16px;font:19px/1.2 Lucky,system-ui;color:inherit;padding:12px 18px}
+.tag{display:inline-block;margin-top:-16px;transform:rotate(-2deg)}
+.intro p{margin:24px auto 8px;font-weight:600;font-size:clamp(18px,2vw,22px)}
+small{display:block;font-size:14px}
+section{background:repeating-linear-gradient(90deg,#f6accb 0 42px,#ffbdd7 42px 84px);border-block:4px solid #301c33;padding:44px 5%}
+.tour{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 32%;align-items:center;gap:8%}
+h2{font:clamp(34px,5vw,56px)/1 Lucky,system-ui;margin:0 0 20px}
+.controls{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+button{cursor:pointer;background:#fff5df;touch-action:manipulation}
+button[aria-pressed=true]{background:#ffce63;transform:translateY(3px);box-shadow:0 1px #301c33}
+:focus-visible{outline:4px solid #005ab1;outline-offset:4px}
+#caption{background:#fff5df;border:3px solid;border-radius:18px;padding:16px;margin:24px 0 0;min-height:112px}
+#screen{display:block;border:4px solid;border-radius:24px;overflow:hidden;box-shadow:0 7px #301c33;background:#18496e;touch-action:pan-y pinch-zoom}
+#screen img{display:block;width:100%;height:auto;aspect-ratio:1206/2622}
+footer{padding-block:30px;gap:14px 24px}
+@media(max-width:660px){
+nav{gap:14px;font-size:14px}nav strong{font-size:20px}
+.tag{font-size:16px;padding:9px 12px}
+.tour{display:flex;flex-direction:column;gap:20px;text-align:center}
+section{padding:30px 4%}
+.controls{grid-template-columns:repeat(3,1fr);gap:10px}
+button{font-size:16px;padding:12px 4px}
+#caption{font-size:16px;min-height:0;padding:10px;margin-top:18px}
+#screen{width:min(72vw,260px)}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><strong>Donut Dunker</strong><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<main>
+<h1><img src="social.png" width="1200" height="630" alt="Donut Dunker. A little dunk. A lot of dough."></h1>
+<div class="intro">
+<span class="tag">Coming to iPhone in the US</span>
+<p>Start with one donut and a cup of coffee. Hire a pastry chef, open a shop and bake your way to another dimension.</p>
+<small>Free to play with optional purchases and rewarded ads.</small>
+</div>
+<section aria-labelledby="tour-title"><div class="tour">
+<div><h2 id="tour-title">Inside the bakery</h2>
+<div class="controls" role="group" aria-label="Choose a game screen" hidden style="display:none"></div>
+<p id="caption" aria-live="polite">Tap the donut to dunk it in coffee. Each dunk earns donuts you can spend on your bakery.</p>
+</div>
+<a id="screen" href="preview-01.png"><img src="preview-01.png" alt="Enlarge the donut and chef hats on the main screen" loading="lazy"></a>
+</div></section>
+</main>
+<footer><a href="support.html">Player support</a><a href="privacy.html">Privacy policy</a><a href="mailto:joincaseflow@gmail.com">joincaseflow@gmail.com</a></footer>
+<script>
+const panel=document.querySelector('.controls'), link=document.querySelector('#screen'), caption=document.querySelector('#caption');
+const pages=[
+ ['Dunk',caption.textContent],
+ ['Bakery','Hire pastry chefs to dunk for you. Your crew keeps baking even when you close the game.'],
+ ['Recipes','Master 150 recipes in order. Each one improves your bakery and earns you a Sprinkle.'],
+ ['Sprinkles','Reach donut milestones to collect Sprinkles automatically. Your bakery keeps growing without a reset.'],
+ ['Skills','Spend Sprinkles on permanent skills. You keep the production bonus from every Sprinkle you earned.'],
+ ['Coffee','Move on from black coffee to a latte or cappuccino. Each new brew boosts production.']
+];
+let index=0,start;
+function select(i){
+ index=(i+pages.length)%pages.length;
+ const [title,description]=pages[index];
+ link.href='preview-0'+(index+1)+'.png';
+ link.firstElementChild.src=link.href;
+ link.firstElementChild.alt='Enlarge the '+title+' screenshot';
+ caption.textContent=description;
+ Array.from(panel.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(index===j)));
+}
+pages.forEach(([name],i)=>{
+ const b=document.createElement('button');
+ b.textContent=name;
+ b.onclick=()=>select(i);
+ panel.append(b);
+});
+panel.hidden=false;
+panel.style.removeProperty('display');
+select(0);
+link.ontouchstart=e=>{start=e.touches.length===1?e.touches[0].clientX:null};
+link.ontouchend=e=>{
+ if(start==null)return;
+ const dx=e.changedTouches[0].clientX-start;
+ if(Math.abs(dx)>50){e.preventDefault();select(index+(dx<0?1:-1))}
+};
+</script>
+</body></html>
